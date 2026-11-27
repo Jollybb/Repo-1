@@ -1,0 +1,5 @@
+numpy
+opencv-python
+Pillow
+fal-client
+pillow-heif   # optional: lets you read iPhone HEIC photos
