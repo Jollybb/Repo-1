@@ -1,0 +1,18 @@
+# Customer photos and outputs never go into git
+inbox/
+jobs/
+job*/
+test*/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Secrets and local env
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
